@@ -1,0 +1,4 @@
+interface:
+  display_name: "从结果倒推方案"
+  short_description: "从对话线索还原目标，用第一性原理比较反向和跨领域的解决办法"
+  default_prompt: "请用 $compare-solution-paths 从我的实际目标倒推方案，简短说明首选和什么情况会改变选择。"
